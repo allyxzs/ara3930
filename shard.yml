@@ -1,0 +1,10 @@
+name: ara3930
+version: 0.1.0
+authors:
+  - allyxzs
+description: "First Steps Planner — financial planner for investing for beginners with adjustable goals, deadlines and priorities (ARA 3930, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara3930:
+    main: src/main.cr
