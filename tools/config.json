@@ -1,0 +1,33 @@
+{
+ "n": 3930,
+ "name": "First Steps Planner",
+ "function": "financial planner for investing for beginners with adjustable goals, deadlines and priorities",
+ "palette": "#a78bfa",
+ "layout": "split",
+ "port": 39300,
+ "defaults": [
+  10000.0,
+  1000.0,
+  400.0,
+  24.0
+ ],
+ "result": [
+  9000.0,
+  375.0,
+  10600.0,
+  10.0
+ ],
+ "inputs": [
+  "Goal amount",
+  "Already set aside",
+  "Monthly contribution",
+  "Months until the deadline"
+ ],
+ "outputs": [
+  "Still to set aside",
+  "Monthly amount needed",
+  "Projected at deadline (current pace)",
+  "Progress so far (%)"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><path d=\"M14 84 #a78bfa34 40 86 40 106 84 M26 84 #a78bfa42 54 78 54 94 84 M40 84 #a78bfa50 66 70 66 80 84\" fill=\"none\" stroke=\"#a78bfa\" stroke-width=\"7\" stroke-linecap=\"round\"/><circle cx=\"60\" cy=\"78\" r=\"5\" fill=\"#a78bfa\"/></svg>"
+}
